@@ -1,0 +1,112 @@
+body{
+    margin: 0px;
+}
+html{
+    scroll-behavior: smooth;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    height: 80px;
+    position: fixed;
+    width: 100%;
+    background-color: rgb(243, 207, 216);
+    border-radius: 10px 10px;
+    box-shadow: 0px 0px 5px;
+}
+nav{
+    margin-top: 10px;
+    padding: 10px;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(143, 176, 247);
+    padding: 5px 15px;
+    font-size: 15px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+nav a:hover{
+    color: ivory;
+    background-color: rgb(92, 139, 94);
+    border-radius: 10px 50px 50px 10px;
+    transition: 0.5s;
+}
+section.home{
+    height: 800px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-image:url("img1.png");
+
+}
+section.project{
+    height: 800px;
+    text-align: center;
+}
+section.howto{
+    height: 800px;
+    text-align: center;
+}
+.kotakBiotek{
+    width: 40%;
+    margin-left: 50px;
+    padding-top: 100px;
+}
+.namaBiotek{
+    font-size: 50px;
+}
+.deskBiotek{
+    color:white;
+    font-size: 20px;
+}
+section.project img{
+    height: 300px;
+}
+.deskProject{
+    width: 60%;
+    margin: auto;
+    padding: 50px 20px;
+    background-color: rgb(165, 223, 250);
+}
+section.howto{
+    height: 640px;
+    padding-top: 100px;
+    background-attachment: fixed;
+    background-repeat:  no-repeat;
+    background-size: cover;
+}
+.howto img{
+    height: 200px;
+}
+.deskHowto{
+    display: flex;
+    width: 60%;
+    margin: auto;
+}
+.dokumentasi{
+    margin: 20px;
+}
+.cardProfile{
+    background-color: lightpink;
+    padding: 15px;
+    width: 300px;
+    margin: auto;
+    text-align: center;
+}
+.imgProfile img{
+    width: 100%;
+}
+.medsos{
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    height: 40px;
+    padding-top: 5px;
+}
+.medsos a{
+    text-decoration: none;
+    padding: 10px 10px;
+    font-size: 24px;
+}
